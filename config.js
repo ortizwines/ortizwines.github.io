@@ -11,6 +11,6 @@ window.ORTIZ_CONFIG = {
   },
 
   // Opcional: chave do reCAPTCHA Enterprise, para a leitura automática do rótulo
-  appCheckKey: "",
+  appCheckKey: "6Lf0wlUuAAAAAFPU-WVfYHMMruGBojOT6CAulhY8",
   modelo: "gemini-3.8-flash"
 };
