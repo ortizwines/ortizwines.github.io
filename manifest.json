@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "Ortiz Wines",
+  "short_name": "Ortiz Wines",
+  "description": "Vinhos argentinos com a explicação de cada rótulo, harmonização e pedido pelo WhatsApp.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFDFB",
+  "theme_color": "#5B1028",
+  "categories": [
+    "shopping",
+    "food"
+  ],
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
